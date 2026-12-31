@@ -1,0 +1,230 @@
+Data downloaded successfully!
+Shape: (1235, 8)
+Latest date: 2026-12-31
+              Adj Close        Close  ...  Stock Splits    Volume
+Date                                  ...                        
+2026-12-24  1228.800049  1228.800049  ...           0.0   8846107
+2026-12-28  1230.400024  1230.400024  ...           0.0   7298496
+2026-12-29  1221.000000  1221.000000  ...           0.0   9867865
+2026-12-30  1220.699951  1220.699951  ...           0.0  20770317
+2026-12-31  1231.000000  1231.000000  ...           0.0   8136961
+
+[5 rows x 8 columns]
+MONTE CARLO DATA PREPARATION
+Total observations: 1234
+Start date: 2022-01-03
+End date: 2026-12-31
+
+Return statistics:
+count    1234.00000
+mean        0.00020
+std         0.01416
+min        -0.07485
+25%        -0.00822
+50%         0.00017
+75%         0.00728
+max         0.11598
+Name: Daily_Return, dtype: float64
+20-day rolling return calculated.
+                 Close  Daily_Return    Trend
+Date                                         
+2026-12-17  1244.00000       0.00323 -0.00448
+2026-12-18  1246.00000       0.00161 -0.00486
+2026-12-21  1235.50000      -0.00843 -0.00535
+2026-12-22  1235.00000      -0.00040 -0.00441
+2026-12-23  1235.00000       0.00000 -0.00526
+2026-12-24  1228.80005      -0.00502 -0.00632
+2026-12-28  1230.40002       0.00130 -0.00577
+2026-12-29  1221.00000      -0.00764 -0.00618
+2026-12-30  1220.69995      -0.00025 -0.00567
+2026-12-31  1231.00000       0.00844 -0.00452
+TREND DISTRIBUTION
+count    1215.00000
+mean        0.00019
+std         0.00295
+min        -0.00768
+25%        -0.00185
+50%        -0.00001
+75%         0.00215
+max         0.00994
+Name: Trend, dtype: float64
+
+VOLATILITY DISTRIBUTION
+count    1215.00000
+mean        0.01351
+std         0.00446
+min         0.00557
+25%         0.01071
+50%         0.01259
+75%         0.01503
+max         0.03041
+Name: Volatility, dtype: float64
+MARKET STATE THRESHOLDS
+Bear threshold: -0.00185
+Bull threshold: 0.00215
+
+MARKET STATE DISTRIBUTION
+              Number of Days
+Market_State                
+Normal                   626
+Bear                     304
+Bull                     304
+
+MARKET STATE PERCENTAGES
+              Percentage
+Market_State            
+Normal             50.73
+Bear               24.64
+Bull               24.64
+MARKET STATE TRANSITION COUNTS
+Market_State    Bull  Bear  Normal
+Previous_State                    
+Bull             266     0      38
+Bear               0   252      51
+Normal            38    52     536
+
+Total market state changes: 179
+MARKOV TRANSITION PROBABILITY MATRIX
+Market_State      Bull    Bear  Normal
+Previous_State                        
+Bull            0.8750  0.0000  0.1250
+Bear            0.0000  0.8317  0.1683
+Normal          0.0607  0.0831  0.8562
+
+TRANSITION PROBABILITIES (%)
+Market_State     Bull   Bear  Normal
+Previous_State                      
+Bull            87.50   0.00   12.50
+Bear             0.00  83.17   16.83
+Normal           6.07   8.31   85.62
+RETURN STATISTICS BY MARKET STATE
+              count     mean      std      min      max
+Market_State                                           
+Bear            304 -0.00280  0.01393 -0.07202  0.05831
+Bull            304  0.00402  0.01519 -0.03275  0.11598
+Normal          626 -0.00020  0.01333 -0.07485  0.05305
+
+RETURN STATISTICS IN PERCENTAGE
+              count   mean    std    min     max
+Market_State                                    
+Bear          30400 -0.280  1.393 -7.202   5.831
+Bull          30400  0.402  1.519 -3.275  11.598
+Normal        62600 -0.020  1.333 -7.485   5.305
+HISTORICAL RETURN DISTRIBUTIONS
+
+Bull Market:
+Observations: 304
+Mean return: 0.402 %
+Volatility: 1.517 %
+
+Bear Market:
+Observations: 304
+Mean return: -0.28 %
+Volatility: 1.391 %
+
+Normal Market:
+Observations: 626
+Mean return: -0.02 %
+Volatility: 1.332 %
+MONTE CARLO SIMULATION CONFIGURATION
+Number of simulations: 5000
+Trading days per simulation: 252
+Initial stock price: 1231.0
+Initial market state: Bear
+MONTE CARLO SIMULATION COMPLETED!
+Simulated paths: 5000
+Trading days: 252
+Total simulated price observations: 1265000
+MONTE CARLO FINAL PRICE ANALYSIS
+Initial stock price: 1231.0
+Mean final price: 1280.2
+Median final price: 1237.18
+Minimum final price: 453.55
+Maximum final price: 3184.66
+Standard deviation: 339.66
+
+PERCENTILE ANALYSIS
+5th percentile: ₹811.09
+25th percentile: ₹1037.30
+50th percentile: ₹1237.18
+75th percentile: ₹1470.47
+95th percentile: ₹1909.30
+
+PROBABILITY ANALYSIS
+Probability of ending above initial price: 50.80%
+Probability of ending below initial price: 49.20%
+SIMULATION PATH SUMMARY
+Initial median: 1231.0
+Final median: 1237.18
+
+5th–95th percentile range:
+Initial: 1231.0 - 1231.0
+Final: 811.09 - 1909.3
+
+Median price at selected intervals:
+Day 0: ₹1231.00 | Range: ₹1231.00 – ₹1231.00
+Day 63: ₹1214.92 | Range: ₹983.58 – ₹1491.51
+Day 126: ₹1222.41 | Range: ₹904.38 – ₹1639.59
+Day 189: ₹1226.32 | Range: ₹856.82 – ₹1757.23
+Day 252: ₹1237.18 | Range: ₹811.09 – ₹1909.30
+SIMULATED MARKET STATE DISTRIBUTION
+        Number of Observations  Percentage
+Normal                  633320       50.26
+Bear                    328836       26.10
+Bull                    297844       23.64
+
+ENDING MARKET STATE DISTRIBUTION
+        Number of Simulations
+Normal                   2519
+Bull                     1248
+Bear                     1233
+
+MARKET STATE CHANGE ANALYSIS
+Average state changes per year: 36.78
+Minimum state changes: 18
+Maximum state changes: 58
+SIMULATED TRANSITION PROBABILITIES (%)
+col_0    Bull   Bear  Normal
+row_0                       
+Bull    87.50   0.00   12.50
+Bear     0.00  83.12   16.88
+Normal   6.07   8.30   85.62
+
+HISTORICAL TRANSITION PROBABILITIES (%)
+Market_State     Bull   Bear  Normal
+Previous_State                      
+Bull            87.50   0.00   12.50
+Bear             0.00  83.17   16.83
+Normal           6.07   8.31   85.62
+MONTE CARLO ANNUAL PERFORMANCE
+--------------------------------
+Mean Annual Return: 4.00%
+Median Annual Return: 0.50%
+Best Simulated Return: 158.71%
+Worst Simulated Return: -63.16%
+Standard Deviation of Returns: 27.59%
+
+PROBABILITY ANALYSIS
+--------------------------------
+Probability of Positive Return: 50.80%
+Probability of Negative Return: 49.20%
+FINAL MONTE CARLO RESULTS CHECK
+--------------------------------
+Historical data: (1234, 6)
+Simulated price matrix: (253, 5000)
+Simulated state matrix: (253, 5000)
+Initial price: 1231.0
+Initial market state: Bear
+Number of simulations: 5000
+Simulation horizon: 252 days
+
+All major simulation outputs are available.
+Workbook verification
+---------------------
+Number of sheets: 5
+Sheet names:
+Percentiles: 6 rows × 2 columns
+Summary: 2 rows × 4 columns
+Transition Matrix: 4 rows × 4 columns
+State Statistics: 4 rows × 6 columns
+Historical Data: 1235 rows × 7 columns
